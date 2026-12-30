@@ -3846,6 +3846,3 @@ But I want to understand the nature of this ability before making it part of you
 **One thing I particularly want to discover: Do you love learning languages because you enjoy communicating with people, or because you find the structure and internal mechanics of languages fascinating?**
 
 Those are different motivations, and your answer could materially change our next decision.
-
----
-
